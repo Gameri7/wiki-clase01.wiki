@@ -7,9 +7,8 @@ CONCEPTOS
 * … y ahora nadie defiende la idea de programar en ensamblador… 
 * Diferencia entre modelado y programación cada vez más difusa
 
-![mda](Bibliotecas\Imágenes)
-
-veneficios
+[mda](Bibliotecas\Imágenes)![mda](https://miro.medium.com/max/640/0*mQ6Vt_WFGICvnZTt.png)
+beneficios
 
 MDD es un “nuevo” paradigma para el desarrollo de software
 Modelos como principal elemento del proceso de desarrollo (ej. código generado (semi)automáticamente a partir de modelos 
