@@ -20,6 +20,7 @@ Facilita evolución y mantenimiento
 Facilita reuso/reimplementación en otras tecnologías
 MDD – Desarrollo de software dirigido por modelos
 
-transformación
+Transformación
+
 ![image](https://user-images.githubusercontent.com/114828587/194210413-8a15c1d0-3c25-4c28-8585-3b401161da55.png)
 
