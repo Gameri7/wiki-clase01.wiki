@@ -21,4 +21,5 @@ Facilita reuso/reimplementación en otras tecnologías
 MDD – Desarrollo de software dirigido por modelos
 
 transformación
-pim a psm.png
+https://github.com/Gameri7/wiki-clase01/blob/cb65eb2edb0f381fda286d15c2741c4a77a276a0/pim%20a%20psm.png
+
