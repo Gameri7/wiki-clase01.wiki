@@ -8,6 +8,7 @@ CONCEPTOS
 * Diferencia entre modelado y programación cada vez más difusa
 
 [mda](Bibliotecas\Imágenes)![mda](https://miro.medium.com/max/640/0*mQ6Vt_WFGICvnZTt.png)
+
 beneficios
 
 MDD es un “nuevo” paradigma para el desarrollo de software
@@ -18,3 +19,5 @@ Mejor comprensión del sistema a desarrollar
 Facilita evolución y mantenimiento 
 Facilita reuso/reimplementación en otras tecnologías
 MDD – Desarrollo de software dirigido por modelos
+
+transformación
